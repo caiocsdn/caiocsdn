@@ -1,64 +1,58 @@
-<!--
-**caiocsdn/caiocsdn** é um repositório especial porque o README.md
-deste repositório aparece diretamente no seu perfil do GitHub.
--->
+# Caio César
 
-![Chrome Dino](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4ff07986208593.5d9a654e92f36.gif)
+**Business Administration Student at UNICAP | Excel, Data Analysis & AI Tools**
 
-<h2 align="left">
-  Olá, eu sou o <a href="https://github.com/caiocsdn">Caio</a>
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="30" />
-</h2>
+Recife, Brazil
 
-* 🎓 Graduando em **Administração**
-* 💻 Desenvolvendo projetos Web, aplicativos e ferramentas
-* 🚀 Gosto de transformar ideias em projetos reais
-* 🌱 Atualmente aprimorando meus conhecimentos em **JavaScript, TypeScript e Node.js**
-* ⭐ Buscando evoluir como desenvolvedor e contribuir com projetos open source
-* ⚡ Interessado em tecnologia, programação e desenvolvimento de software
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Caio%20C%C3%A9sar-0A66C2?style=flat-square)](https://www.linkedin.com/in/caio-c%C3%A9sar-b5145442a/)
 
-#### Linguagens e Ferramentas
+I use Excel, web pages and AI tools to turn raw data into clear answers. My interests are administrative processes, data analysis and productivity tools.
 
-<p>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"></code>
-  <code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code"></code>
-</p>
+## Featured projects
 
-<br />
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/caiocsdn/dashboard-vendas-porsche"><img src="https://raw.githubusercontent.com/caiocsdn/dashboard-vendas-porsche/HEAD/prints/dashboard.png" alt="Porsche sales dashboard with revenue indicators and charts"></a>
+      <h3><a href="https://github.com/caiocsdn/dashboard-vendas-porsche">Porsche Sales Dashboard</a></h3>
+      <p>Interactive web dashboard covering 100 sales records, with filters by model, location, year and payment method.</p>
+      <p><a href="https://caiocsdn.github.io/dashboard-vendas-porsche/"><b>Open the live dashboard</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/caiocsdn/dashboard-vendas-xbox-game-pass"><img src="https://raw.githubusercontent.com/caiocsdn/dashboard-vendas-xbox-game-pass/HEAD/images/dashboard.png" alt="Xbox Game Pass sales dashboard in Excel"></a>
+      <h3><a href="https://github.com/caiocsdn/dashboard-vendas-xbox-game-pass">Xbox Game Pass Sales Dashboard</a></h3>
+      <p>Excel dashboard analyzing 295 subscriptions by plan, type and renewal, using PivotTables and slicers.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/caiocsdn/simulador-fundos-imobiliarios"><img src="https://raw.githubusercontent.com/caiocsdn/simulador-fundos-imobiliarios/HEAD/prints/perfil-moderado.png" alt="Real estate fund simulator in Excel"></a>
+      <h3><a href="https://github.com/caiocsdn/simulador-fundos-imobiliarios">Real Estate Fund Simulator</a></h3>
+      <p>Excel tool that projects long-term investment growth and splits contributions by investor profile.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/caiocsdn/organizador-imposto-de-renda"><img src="https://raw.githubusercontent.com/caiocsdn/organizador-imposto-de-renda/HEAD/images/inicio.png" alt="Home screen of the income tax organizer in Excel"></a>
+      <h3><a href="https://github.com/caiocsdn/organizador-imposto-de-renda">Income Tax Organizer</a></h3>
+      <p>Excel workbook with data validation, a document checklist and automatic summaries.</p>
+    </td>
+  </tr>
+</table>
 
-#### Estatísticas do GitHub
+**Also:** [WhatsApp Sticker Bot](https://github.com/caiocsdn/figurinhas-bot), an open-source Node.js bot that turns images, videos and GIFs into stickers.
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=caiocsdn&show_icons=true&theme=blue-green&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caiocsdn&layout=compact&langs_count=6&theme=blue-green&hide_border=true" />
-</p>
+These projects were built with AI assistance. Their documentation is in Portuguese.
 
-#### Projetos
+## Tools
 
-* **wa-sticker-bot** — Bot de WhatsApp que transforma imagens, vídeos e GIFs em figurinhas
+| Area | What I use |
+| --- | --- |
+| Data and spreadsheets | Excel: formulas, PivotTables, slicers, data validation and dashboards |
+| Office | Word and PowerPoint |
+| AI | Claude, for building, testing and documenting projects |
+| Web | HTML, CSS, JavaScript and Node.js, with AI assistance |
 
-#### Onde me encontrar
+## Courses
 
-<p align="left">
-  <a href="https://github.com/caiocsdn">
-    <img src="https://img.shields.io/badge/GitHub-caiocsdn-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
-<br />
-
-![Visualizações do perfil](https://komarev.com/ghpvc/?username=caiocsdn\&color=006bed)
-
----
-
-<p align="center">
-  <i>Construindo, aprendendo e evoluindo um projeto de cada vez.</i>
-</p>
+- **Reclame AQUI - Dados e IA na Prática** (Data and AI in Practice), DIO, 29 hours, 2026
+- **Microsoft Excel na Prática**, Fundação Bradesco, 16 hours, 2026
+- **Microsoft Word na Prática**, Fundação Bradesco, 16 hours, 2026
