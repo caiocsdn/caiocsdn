@@ -10,7 +10,7 @@ deste repositório aparece diretamente no seu perfil do GitHub.
   <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="30" />
 </h2>
 
-* 🎓 Graduando em **Sistemas de Informação**
+* 🎓 Graduando em **Administração**
 * 💻 Desenvolvendo projetos Web, aplicativos e ferramentas
 * 🚀 Gosto de transformar ideias em projetos reais
 * 🌱 Atualmente aprimorando meus conhecimentos em **JavaScript, TypeScript e Node.js**
